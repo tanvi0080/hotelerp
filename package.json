@@ -1,0 +1,14 @@
+{
+  "name": "hotelerp-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mobile-first Restaurant ERP Management Software",
+  "scripts": {
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev:backend": "npm --prefix backend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "build:backend": "npm --prefix backend run build",
+    "typecheck:frontend": "npm --prefix frontend run typecheck",
+    "typecheck:backend": "npm --prefix backend run typecheck"
+  }
+}
